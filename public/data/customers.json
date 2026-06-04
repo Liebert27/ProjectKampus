@@ -1,0 +1,107 @@
+[
+  {
+    "id": "CUST-500",
+    "name": "Rafli Hanafi",
+    "email": "rafli@example.com",
+    "phone": "0812-3456-7801",
+    "loyalty": "Gold"
+  },
+  {
+    "id": "CUST-501",
+    "name": "Ari",
+    "email": "ari@example.com",
+    "phone": "0812-3456-7802",
+    "loyalty": "Silver"
+  },
+  {
+    "id": "CUST-502",
+    "name": "Sinta Permata",
+    "email": "sinta.p@example.com",
+    "phone": "0812-3456-7803",
+    "loyalty": "Bronze"
+  },
+  {
+    "id": "CUST-503",
+    "name": "Budi Santoso",
+    "email": "budi.s@example.com",
+    "phone": "0812-3456-7804",
+    "loyalty": "Gold"
+  },
+  {
+    "id": "CUST-504",
+    "name": "Gede Abhita",
+    "email": "gede.abhita@example.com",
+    "phone": "0812-3456-7805",
+    "loyalty": "Silver"
+  },
+  {
+    "id": "CUST-505",
+    "name": "Fitra Ramadhan",
+    "email": "fitra.r@example.com",
+    "phone": "0812-3456-7806",
+    "loyalty": "Bronze"
+  },
+  {
+    "id": "CUST-506",
+    "name": "Victor Wijaya",
+    "email": "victor.w@example.com",
+    "phone": "0812-3456-7807",
+    "loyalty": "Gold"
+  },
+  {
+    "id": "CUST-507",
+    "name": "Dewi Lestari",
+    "email": "dewi.l@example.com",
+    "phone": "0812-3456-7808",
+    "loyalty": "Silver"
+  },
+  {
+    "id": "CUST-508",
+    "name": "Andi Pratama",
+    "email": "andi.p@example.com",
+    "phone": "0812-3456-7809",
+    "loyalty": "Bronze"
+  },
+  {
+    "id": "CUST-509",
+    "name": "Saka Tatal",
+    "email": "saka.t@technature.com",
+    "phone": "0812-3456-7810",
+    "loyalty": "Gold"
+  },
+  {
+    "id": "CUST-510",
+    "name": "Erion Putra",
+    "email": "erion.p@technature.com",
+    "phone": "0812-3456-7811",
+    "loyalty": "Silver"
+  },
+  {
+    "id": "CUST-511",
+    "name": "Maya Sophea",
+    "email": "maya.s@example.com",
+    "phone": "0812-3456-7812",
+    "loyalty": "Bronze"
+  },
+  {
+    "id": "CUST-512",
+    "name": "Rizky Fauzi",
+    "email": "rizky.f@example.com",
+    "phone": "0812-3456-7813",
+    "loyalty": "Gold"
+  },
+  {
+    "id": "CUST-513",
+    "name": "Lihnnss Gaming",
+    "email": "lihnnss@minefort.com",
+    "phone": "0812-3456-7814",
+    "loyalty": "Silver"
+  },
+  {
+    "id": "CUST-514",
+    "name": "Hanafi Salim",
+    "email": "hanafi.s@example.com",
+    "phone": "0812-3456-7815",
+    "loyalty": "Bronze"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "orders": 85,
+    "delivered": 192,
+    "canceled": 12,
+    "revenue": "14.5M"
+  },
+  "recentActivities": [
+    { "id": 1, "title": "Pesanan Beras Penyalai 10kg", "time": "2 menit yang lalu" },
+    { "id": 2, "title": "Pembayaran BarberPro #A12", "time": "10 menit yang lalu" },
+    { "id": 3, "title": "Stok LiFePO4 diperbarui", "time": "1 jam yang lalu" },
+    { "id": 4, "title": "Pelanggan baru: Gede Abhita", "time": "3 jam yang lalu" }
+  ]
+}

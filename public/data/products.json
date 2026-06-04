@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Crispy Shrimp and Grits",
+    "price": 45000,
+    "description": "Udang krispi pilihan dengan jahe, madu, dan lada. Disajikan dengan saus keju cheddar dan roti panggang renyah untuk pengalaman bersantap yang sempurna.",
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Breast Grill Chicken Sauce",
+    "price": 55000,
+    "description": "Dada ayam panggang premium dengan saus spesial, dipadukan dengan rempah pilihan, lada hitam, dan disajikan bersama sayuran organik segar.",
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Crispy Salad and Avocado",
+    "price": 35000,
+    "description": "Salad segar dengan potongan alpukat mentega, tomat ceri, dan sayuran hijau. Disiram dengan saus dressing minyak zaitun dan taburan keju feta.",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Meatball with Canola Oil",
+    "price": 42000,
+    "description": "Bola daging sapi pilihan yang dimasak sempurna menggunakan minyak kanola sehat, disajikan dengan saus tomat khas Italia dan taburan peterseli.",
+    "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Pecel with Peanut Sauce",
+    "price": 28000,
+    "description": "Hidangan tradisional berisi aneka sayuran rebus yang disiram dengan saus kacang kental yang gurih, pedas, dan manis. Disajikan dengan rempeyek renyah.",
+    "image": "https://i.pinimg.com/originals/8a/47/0f/8a470f1e4f61389c917a789195fbdddf.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Spaghetti Carbonara",
+    "price": 48000,
+    "description": "Pasta spaghetti al dente dengan saus carbonara yang creamy dari kuning telur dan keju parmesan, ditaburi lada hitam dan potongan daging sapi asap.",
+    "image": "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?q=80&w=800&auto=format&fit=crop"
+  }
+]

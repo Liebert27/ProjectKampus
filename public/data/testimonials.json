@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Budi Santoso",
+    "review": "Makanannya sangat enak dan pengirimannya super cepat. Nasi Goreng Spesialnya benar-benar juara!",
+    "avatar": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "id": 2,
+    "name": "Siti Aminah",
+    "review": "Aplikasi yang sangat mudah digunakan. Saya sangat suka ayam bakarnya, bumbunya meresap sempurna sampai ke dalam.",
+    "avatar": "https://i.pravatar.cc/150?img=42"
+  },
+  {
+    "id": 3,
+    "name": "Reza Rahadian",
+    "review": "Harga terjangkau tapi rasanya seperti makan di restoran bintang lima. Selalu jadi andalan saat makan siang di kantor.",
+    "avatar": "https://i.pravatar.cc/150?img=13"
+  },
+  {
+    "id": 4,
+    "name": "Dewi Lestari",
+    "review": "Sangat membantu saat tidak sempat masak di rumah. Kurirnya ramah dan makanannya selalu sampai dalam keadaan hangat.",
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 5,
+    "name": "Andi Wijaya",
+    "review": "Menu minumannya juga sangat menyegarkan. Proses pesannya simpel, tidak banyak tombol yang membingungkan. Mantap Sedap!",
+    "avatar": "https://i.pravatar.cc/150?img=68"
+  }
+]
